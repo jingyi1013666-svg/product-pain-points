@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品用户痛点分析"
+  short_description: "从 Reddit 用户讨论中识别痛点、替代方案和付费信号，提出产品定位与 MVP 建议"
+  default_prompt: "用 $product-pain-points 调研我的产品想法，引用 Reddit 原帖，分析用户痛点、竞品和付费意愿，建议先验证哪些功能。"
